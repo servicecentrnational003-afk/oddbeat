@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oddbeat, hand-wound watches from Besançon</title>
+<meta name="description" content="A hand-wound watch you can look into with a loupe. A concept by SFX Design Studio.">
+<meta name="theme-color" content="#04216a"><meta property="og:title" content="Oddbeat. Look closer"><meta property="og:description" content="Move the loupe over the watch and see the movement inside."><meta property="og:type" content="website"><meta property="og:url" content="https://servicecentrnational003-afk.github.io/oddbeat/"><meta property="og:image" content="https://servicecentrnational003-afk.github.io/oddbeat/img/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/mozillaheadline.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="img/watch.webp" as="image"><link rel="stylesheet" href="style.css"></head>
+<body>
+<a class="skip" href="#price">Skip to price and ordering</a>
+<header><a class="mark" href="#top">Oddbeat</a><nav aria-label="Main"><a href="#inside">Movement</a><a href="#dial">Dials</a><a href="#price">Price</a></nav></header>
+<div id="crown" aria-hidden="true"><output id="hrs">0 h</output><canvas></canvas></div>
+<main>
+<section id="top" class="hero"><canvas id="c-hero" tabindex="0" role="img" aria-label="A steel watch with a white dial. A loupe over it shows the movement inside. Arrow keys move the loupe."></canvas>
+ <div class="tx"><h1>Look closer</h1><p>Hand-wound watches, made one at a time in Besançon.</p><a class="b" href="#price">Order yours</a><p class="hint">Move the loupe to see inside.</p></div></section>
+
+<section class="wind" id="wind"><div class="pin"><div class="tx"><h2>Your thumb is the engine</h2><p>There is no battery. You turn the crown, a spring coils up, and the watch lives on it uncoiling.</p></div>
+ <figure id="iris"><img src="img/wind.webp" alt="A craftsman’s thumb and finger turning the crown of the watch" width="1536" height="1024"></figure>
+ <p class="count"><b id="turns">0</b><span>of 26 turns gives you 52 hours</span></p></div></section>
+
+<section class="inside" id="inside"><div class="a"><figure class="px"><img src="img/gears.webp" loading="lazy" alt="Brass wheels meshing between steel bridges, with ruby bearings and blued screws" width="1536" height="1024"></figure>
+ <div class="tx"><h2>Brass, steel and rubies</h2><p>Each wheel turns the next one faster. The first takes eight hours to go round, the last takes six seconds.</p></div></div>
+ <div class="z"><div class="tx"><h2>This is the tick</h2><p>Two rubies stop the small wheel, let one tooth go, and stop it again. Five times a second.</p><button class="b" id="tick" aria-pressed="false">Hear it</button></div>
+ <figure class="disc"><img src="img/escape.webp" loading="lazy" alt="The escape wheel, two ruby pallets and the gold balance wheel with its blue spring" width="1536" height="1024"></figure></div></section>
+
+<section class="heat" id="heat"><canvas id="c-heat" role="img" aria-label="Seven steel screws on a brass tray over a flame, coloured by heat from bare steel to blue"></canvas>
+ <div class="tx"><h2>Colour comes from heat</h2><div><label for="temp">Heat</label><input type="range" id="temp" min="0" max="6" step="0.01" value="6"><p class="big" aria-live="polite"><b id="tv">300</b> °C, <span id="tn">deep blue</span></p></div><p>We don’t paint the screws. We heat the steel and take it off at the right second. Yours keep the colour you stop at.</p></div></section>
+
+<section class="parts" id="parts"><div class="tx"><h2>Nothing is glued</h2><p>Every part comes out with a screwdriver, so any watchmaker can repair it. We send the drawings to whoever asks.</p></div>
+ <canvas id="c-parts" tabindex="0" role="img" aria-label="All the parts of the watch laid out on blue. Arrow keys move the loupe."></canvas></section>
+
+<section class="bench"><figure class="px"><img src="img/bench.webp" loading="lazy" alt="A watchmaker with a loupe working at a wooden bench by a tall window" width="1536" height="1024"></figure>
+ <div class="tx"><h2>One person makes yours</h2><p>The same hands cut it, fit it, set it running and pack it. It takes about five months, and you can write to them at any point.</p></div></section>
+
+<section class="dial" id="dial"><canvas id="c-dial" role="img" aria-label="The watch with the chosen dial"></canvas>
+ <div class="tx"><h2>Pick a dial</h2><p>Enamel, fired in a kiln. The crown sits on the left, so it never digs into your hand.</p>
+ <div class="dials" role="group" aria-label="Dial colour"><button data-d="watch" aria-pressed="true"><i style="background:#ece7db"></i>Kiln white</button><button data-d="cornflower" aria-pressed="false"><i style="background:#5b83e6"></i>Cornflower</button><button data-d="oxblood" aria-pressed="false"><i style="background:#5d0a10"></i>Oxblood</button><button data-d="moss" aria-pressed="false"><i style="background:#1d3a0d"></i>Moss</button></div></div></section>
+
+<section class="eng" id="engrave"><div class="plate"><img src="img/engrave.webp" loading="lazy" alt="An engraver’s hand cutting into a steel plate" width="1536" height="1024"><span id="cut" aria-hidden="true">Your name</span></div>
+ <div class="tx"><h2>Made for whom?</h2><p>The name is cut by hand on the inside, where only you and a watchmaker will see it.</p><label for="name">Name to engrave</label><input id="name" maxlength="18" autocomplete="off"></div></section>
+
+<div class="solid">
+<section id="price"><h2>€6,400, ready in about five months</h2>
+ <div class="cols"><figure><img src="img/wrist.webp" loading="lazy" alt="The watch on a wrist with a tan strap, in light rain" width="1536" height="1024"></figure>
+ <form id="f" novalidate><h3>Your watch</h3><p id="sum"></p><label for="mail">Email</label><input id="mail" type="email" autocomplete="email" aria-describedby="msg"><button class="b">Ask for a place</button><p id="msg" role="status">You pay a third to start and the rest when it is finished.</p></form></div>
+ <dl><div><dt>Case</dt><dd>39 mm steel, 9.8 mm thick</dd></div><div><dt>Movement</dt><dd>Hand-wound, 18,000 beats an hour</dd></div><div><dt>Running time</dt><dd>52 hours from full</dd></div><div><dt>Water</dt><dd>Rain and hand washing, not swimming</dd></div><div><dt>Strap</dt><dd>Calf leather, 20 mm, cut to your wrist</dd></div><div><dt>Included</dt><dd>Dial, screw colour and engraving</dd></div></dl></section>
+<section id="care"><h2>Bring it back every six years</h2><p>We clean it, oil it and set it again. The first service is part of the price. After that it is €380.</p></section>
+<section id="ask"><h2>Before you ask</h2>
+ <details><summary>What if I forget to wind it?</summary><p>It stops, and nothing is harmed. Wind it, set the time, carry on.</p></details>
+ <details><summary>How accurate is it?</summary><p>Within about five seconds a day when it leaves us. Your phone is better at this. It is worse at being passed on.</p></details>
+ <details><summary>Can I see one first?</summary><p>Yes, at the workshop in Besançon, by appointment.</p></details>
+ <details><summary>Can I change my mind?</summary><p>Until the name is cut, yes, and you get the deposit back.</p></details></section>
+<footer><p>Oddbeat is a concept by SFX Design Studio. The brand, people, prices and terms are invented, the photos are AI-generated, and the form sends nothing.</p><a href="#top">Back to the start</a></footer>
+</div></main>
+<script type="module" src="app.js"></script></body></html>
